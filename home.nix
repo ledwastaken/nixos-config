@@ -9,6 +9,14 @@
      enable = true;
      theme = "gruvbox_dark";
      settings = {
+       cursor = {
+         style = {
+           shape = "Underline";
+           blinking = "On";
+         };
+         blink_interval = 500;
+         blink_timeout = 0;
+       };
        window = {
          opacity = 0.8;
          padding = {
@@ -24,6 +32,14 @@
          size = 6.0;
        };
      };
+  };
+
+  programs.bash = {
+    enable = true;
+
+    initExtra = ''
+      PS1='\[\e[0;32m\]\w\[\e[0m\] '
+    '';
   };
 
   programs.feh.enable = true;
