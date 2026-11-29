@@ -7,7 +7,7 @@
 
   programs.alacritty = {
      enable = true;
-     theme = "gruvbox_dark";
+     theme = "alacritty_0_12";
      settings = {
        cursor = {
          style = {
@@ -38,7 +38,7 @@
     enable = true;
 
     initExtra = ''
-      PS1='\[\e[0;32m\]\w\[\e[0m\] '
+      PS1='\[\e[0;94m\]\w\[\e[0m\] '
     '';
   };
 
