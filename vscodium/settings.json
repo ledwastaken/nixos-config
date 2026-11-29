@@ -4,5 +4,12 @@
 	"editor.rulers": [
 		100
 	],
-	"editor.minimap.enabled": false
+	"editor.minimap.enabled": false,
+	"rust-analyzer.lens.enable": false,
+	"rust-analyzer.inlayHints.typeHints.enable": false,
+	"rust-analyzer.inlayHints.chainingHints.enable": false,
+	"rust-analyzer.inlayHints.closingBraceHints.enable": false,
+	"rust-analyzer.inlayHints.genericParameterHints.const.enable": false,
+	"rust-analyzer.inlayHints.impliedDynTraitHints.enable": false,
+	"rust-analyzer.inlayHints.parameterHints.enable": false
 }
