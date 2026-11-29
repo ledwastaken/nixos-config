@@ -93,6 +93,11 @@
     discord
     scrot
     xclip
+    fastfetch
+    neovim
+
+    clang-tools
+    clang
   ];
 
   # This value determines the Home Manager release that your
