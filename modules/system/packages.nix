@@ -8,5 +8,6 @@
     wget
     alacritty
     tree
+    inkscape
   ];
 }
