@@ -88,6 +88,7 @@
   home.file.".config/polybar/launch.sh".source = ./polybar/launch.sh;
   home.file.".config/polybar/disk.sh".source = ./polybar/disk.sh;
   home.file.".config/wallpapers/asian-urban-mystery.jpg".source = ./wallpapers/asian-urban-mystery.jpg;
+  home.file.".config/wallpapers/skyrocket.png".source = ./wallpapers/skyrocket.png;
 
   home.packages = with pkgs; [
     discord
